@@ -1,0 +1,38 @@
+# Çekirdek
+numpy
+pandas
+scikit-learn
+joblib
+matplotlib
+plotly
+
+# HPO
+optuna>=4.9
+optuna-dashboard
+
+# Tabular modeller
+lightgbm>=4.7.0
+xgboost
+
+# Görüntü fazı (Severstal / NEU-DET)
+# CUDA'lı torch için: https://pytorch.org/get-started/locally/ adresinden uygun komutu kullan
+torch
+torchvision
+segmentation-models-pytorch
+albumentations
+
+# Deney takibi
+wandb
+
+# Veri indirme (Kaggle)
+kaggle
+
+# Geliştirme
+ruff
+pytest
+
+# Author Tree-Based IDS reproduction (SMOTE preserved with user approval)
+imbalanced-learn>=0.14.2
+
+# LCCDE author model, approved for the second integration pilot
+catboost>=1.2.10

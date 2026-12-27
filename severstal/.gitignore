@@ -1,0 +1,16 @@
+.venv/
+.env
+.env.*
+kaggle.json
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
+wandb/
+*.db
+*.ckpt
+*.pth
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/

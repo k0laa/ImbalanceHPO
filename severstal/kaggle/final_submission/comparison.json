@@ -1,0 +1,80 @@
+{
+  "pooled": {
+    "single": {
+      "macro": 0.5763528535322192,
+      "class2": 0.32070891919810596,
+      "images": 11311,
+      "positive": 223,
+      "truth": [
+        3520522,
+        750919,
+        117257717,
+        24547173
+      ],
+      "pixels": [
+        3946080,
+        1056452,
+        134277122,
+        27439426
+      ],
+      "hit": [
+        1932855,
+        289820,
+        90646194,
+        19396833
+      ],
+      "alerts": 0,
+      "rescued": 0,
+      "misses": 103,
+      "false_alarms": 85,
+      "local_competition_metric": 0.9134111967075887
+    },
+    "cascade": {
+      "macro": 0.6163732782097168,
+      "class2": 0.46151114016793937,
+      "images": 11311,
+      "positive": 223,
+      "truth": [
+        3520522,
+        750919,
+        117257717,
+        24547173
+      ],
+      "pixels": [
+        3581083,
+        521683,
+        125090398,
+        32482850
+      ],
+      "hit": [
+        1914994,
+        293660,
+        89294205,
+        20752095
+      ],
+      "alerts": 0,
+      "rescued": 0,
+      "misses": 119,
+      "false_alarms": 25,
+      "local_competition_metric": 0.9231720934188266
+    }
+  },
+  "choices": [
+    0,
+    1,
+    1,
+    2,
+    2,
+    2
+  ],
+  "selected": "cascade",
+  "deployment_fold": 0,
+  "deployment_recipe": 2,
+  "deployment_cascade": {
+    "coarse_threshold": 0.25,
+    "fine_weight": 0.7,
+    "margin": 64,
+    "mask_threshold": 0.55
+  },
+  "policy": "Choose family by pooled validation competition metric. Deploy fold 0, modal selected settings."
+}

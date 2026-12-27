@@ -1,0 +1,58 @@
+# Python and tooling
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Local data, caches and experiments
+data/**
+!data/.gitkeep
+outputs/**
+!outputs/.gitkeep
+output/**
+!output/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+*.joblib
+*.log
+*.tmp
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.tar.gz
+*.zip
+**/submission.csv
+**/weights/
+
+# Generated reports and frontend artifacts
+dist/
+build/
+*.html
+*.png
+*.jpg
+*.jpeg
+*.parquet
+
+# Legacy nested repositories and local tooling
+*/.git-legacy/
+.idea/
+.claude/
+AGENTS.md
+CLAUDE.md
+
+# Deliberately excluded documents
+/belgeler/
+
+/severstal/reports/
+/severstal/requirements-*-backup.txt
+/cicids2017/lecture/
+/cicids2017/output/
+/cicids2017/outputs/

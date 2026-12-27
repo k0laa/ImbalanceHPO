@@ -1,0 +1,39 @@
+# Ortam & sırlar
+.venv/
+.env
+.env.*
+kaggle.json
+*.pem
+
+# Veri & modeller (repoya girmez)
+data/*
+!data/.gitkeep
+datasets/
+*.csv
+*.h5
+*.ckpt
+*.pth
+
+# Optuna & deney çıktıları
+*.db
+wandb/
+mlruns/
+outputs/
+output/
+tmp/
+*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+.ruff_cache/
+.pytest_cache/
+
+# Claude Code kişisel ayarlar
+.claude/settings.local.json
+CLAUDE.local.md

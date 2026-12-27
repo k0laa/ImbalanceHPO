@@ -1,0 +1,8 @@
+{
+  "csv_rows": 22024,
+  "synthetic_gpu_ms_per_image": {
+    "single": 3.1069115750142373,
+    "cascade": 15.40485589994205
+  },
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}
